@@ -4,3 +4,6 @@ MySQL s'exécute sur un serveur linux Ubuntu Server 18.04.1 LTS. La configuratio
 ## Users
 1. Administrator
 1. remote
+
+#Config de server
+CREATE SCHEMA `RECETTE` ;
